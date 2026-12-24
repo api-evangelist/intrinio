@@ -72,9 +72,10 @@ Intrinio is a financial data platform delivering real-time, delayed, and histori
 
 Everything profiled for Intrinio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/intrinio/](https://apis.io/providers/intrinio/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [Intrinio Web API v2](https://apis.io/apis/intrinio/intrinio-web-api-v2/) — Intrinio's REST API for financial data — stock prices, options, fundamentals, estimates, ETFs, indices, corporate actions, and ESG — with API-key…
+- [Intrinio API](https://apis.io/apis/intrinio/intrinio-api/) — Intrinio API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-24); not the provider's own document.
 
 ### Published properties
 
@@ -92,6 +93,12 @@ Model Context Protocol servers that expose the API to agents.
 
 - [Intrinio MCP Server](https://apis.io/servers/intrinio/intrinio-mcp-server/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Intrinio API Rules](https://apis.io/rules/intrinio/intrinio-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -105,17 +112,25 @@ The permissions the API asks for.
 
 - [Intrinio Scopes](https://apis.io/scopes/intrinio/intrinio-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (3)
 
 Published plans, tiers and prices.
 
 - [Intrinio Plans](https://apis.io/plans/intrinio/intrinio-plans/)
+- [Intrinio Plans Pricing](https://apis.io/plans/intrinio/intrinio-plans-pricing/)
+- [Intrinio Price Estimates](https://apis.io/plans/intrinio/intrinio-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
 - [Intrinio Rate Limits](https://apis.io/rate-limits/intrinio/intrinio-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Intrinio Finops](https://apis.io/finops/intrinio/intrinio-finops/)
 
 ## Where to find this API
 
@@ -128,7 +143,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://intrinio.com/pricing)
 - [Sign up](https://account.intrinio.com/signup)
 - [Support](https://help.intrinio.com)
-- [Blog](https://intrinio.com/blog/rss.xml)
+- [Blog](https://intrinio.com/blog)
 - [Terms of service](https://about.intrinio.com/terms)
 - [Privacy policy](https://about.intrinio.com/privacy)
 - [GitHub](https://github.com/intrinio)
@@ -136,18 +151,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 81.7 |
+| Discoverability | 75.0 |
 | Contract quality | 39.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 50.0 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 54.8 |
-| Access clarity | 63.2 |
+| Access clarity | 72.3 |
 
-**Agent readiness 46.8** — agent-ready (gated down from agent-native)
+**Agent readiness 45.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,7 +175,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -172,8 +187,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 38.0** — Securities & Market Data
+**Regulatory alignment 32.4** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/intrinio/](https://apis.io/providers/intrinio/).
 
